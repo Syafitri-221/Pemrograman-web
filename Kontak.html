@@ -76,6 +76,24 @@
                             </select>
                         </div>
 
+                        <!-- FITUR BARU: DYNAMIC INPUT DENGAN TOMBOL TAMBAH -->
+                        <div class="form-group">
+                            <label>Link Website Acuan / Referensi Desain Anda :</label>
+                            <p style="font-size: 0.85rem; color:#666; margin-bottom: 8px;">
+                                Punya contoh website yang Anda sukai? Klik tombol tambah jka memiliki lebih dari 1 tautan acuan.
+                            </p>
+
+                            <!-- Wadah penampung elemen inputan yang ditambahkan JS -->
+                             <div id="wadah-referensi">
+                                <div class="dynamic-input-row" id="referensi-row-1">
+                                    <input type="url" name="referensi_link[]" placeholder="[Link bermasalah akan dihapus]" class="input-dynamic">
+                                </div>
+                             </div>
+
+                             <!-- Tombol Pemicu JavaScript tambahInputLink() -->
+                              <button type="button" class="btn-tambah" onclick="tambahInputLink()">+ Tambah Link Acuan Lain</button>
+                        </div>
+
                         <div class="form-group">
                             <label>Layanan Tambahan (Add-ons)</label>
                             <div class="checkbox-group">
@@ -115,7 +133,7 @@
                     Kunjungi studio kami atau hubungi tim customer support resmi</p>
 
                 <div class="info-item">
-                    <strong>Alamat Studio:</strong>
+                    <strong>🏢 Alamat Studio:</strong>
                     <p>Poliban Digicraft Studio Banjarmasin<br>
                         Gedung Laboratorium Bisnis Digital, Kampus Politeknik Negeri Banjarmasin <br>
                         Jl. Brigjen Hasan Basry, Kayu Tangi, Banjarmasin, Kalimantan Selatan <br>
@@ -123,17 +141,17 @@
                 </div>
 
                 <div class="info-item">
-                    <strong>Email Resmi:</strong>
+                    <strong>📧 Email Resmi:</strong>
                     <p>info@digicraftstudio_poliban.ac.id</p>
                 </div>
 
                 <div class="info-item">
-                    <strong>WhatsApp CS:</strong>
+                    <strong>📞 WhatsApp CS:</strong>
                     <p>0812-5555-888</p>
                 </div>
 
                 <div class="info-item">
-                    <strong>Lokasi Studio di Google Maps</strong>
+                    <strong>📍 Lokasi Studio di Google Maps</strong>
                     <div class="map-container">
                         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.2197196479115!2d114.57935537497187!3d-3.2956938966791935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2de423a80d47ba6b%3A0x8f5abfaddfe5a2d7!2sPoliteknik%20Negeri%20Banjarmasin!5e0!3m2!1sid!2sid!4v1789957025961!5m2!1sid!2sid" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                     </div>
@@ -149,5 +167,6 @@
             <p>&copy; 2026 Poliban Digicraft Studio - Hak Cipta Dilindungi Undang-Undang.</p>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>

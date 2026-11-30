@@ -23,7 +23,7 @@ function hitungEstimasi () {
 
     // Validasi pemilihan paket dasar
     if (!paketSelect.value) {
-        alert("Peringatan: Silakann pilih salah satu paket layanan terlebih dahulu!");
+        alert("Peringatan: Silakan pilih salah satu paket layanan terlebih dahulu!");
         return;
     }
 
@@ -62,7 +62,7 @@ function tambahInputLink() {
     // 4. Sisipkan elemen baru ke dalam container DOM
     container.appendChild(divBaru);
 
-    console.log("Input link referensi ke-" + jumlahLink + " berhasil ditambahkan.");
+    console.log("Input link referensi ke-" + jumlahLink + "berhasil ditambahkan.");
 }
 
 // Fungsi Menghapus Baris Inputan Tertentu
@@ -70,6 +70,6 @@ function hapusInputLink(rowId) {
     let barisTarget = document.getElementById(rowId);
     if (barisTarget) {
         barisTarget.remove() ;
-        console.log("Elemen " + rowId + " berhasil dihapus.")
+        console.log("Elemen " + rowId + "berhasil dihapus.")
     }
 }
